@@ -46,7 +46,7 @@
         const title = A.t(it.title);
         const imgPath = it.type === "video" ? it.poster : it.thumb || it.src;
         const thumbHtml = imgPath
-          ? `<img src="${A.esc(encodeURI(imgPath))}" width="600" height="750" loading="lazy" alt="${A.esc(title)}">`
+          ? `<img src="${A.esc(encodeURI(imgPath))}" width="600" height="750" loading="lazy" decoding="async" alt="${A.esc(title)}">`
           : `<div class="gal-fallback"></div>`;
 
         return `

@@ -71,8 +71,11 @@ C.batches?.groups?.forEach((g, gi) => {
   });
 });
 
-// (e): Gallery types and category IDs
+// (e): Gallery types, category IDs, and duplicate src check
 const catIds = new Set((C.gallery?.categories || []).map((c) => c.id));
+const seenSrc = new Set();
+const usedGalleryFiles = new Set();
+
 C.gallery?.items?.forEach((it, idx) => {
   if (it.type !== "image" && it.type !== "video") {
     errors.push(`Invalid gallery item type at gallery.items[${idx}]: ${it.type}`);
@@ -82,7 +85,37 @@ C.gallery?.items?.forEach((it, idx) => {
       errors.push(`Unknown gallery category '${cid}' at gallery.items[${idx}]`);
     }
   });
+  if (seenSrc.has(it.src)) {
+    errors.push(`Duplicate gallery src at gallery.items[${idx}]: ${it.src}`);
+  }
+  seenSrc.add(it.src);
+  if (it.src) usedGalleryFiles.add(it.src);
+  if (it.thumb) usedGalleryFiles.add(it.thumb);
+  if (it.poster) usedGalleryFiles.add(it.poster);
 });
+
+// (f): Orphaned media check (every .mp4 in media/videos/ and -sm.webp in media/photos/web/)
+function listFiles(dir) {
+  const out = [];
+  if (!fs.existsSync(dir)) return out;
+  for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, ent.name);
+    if (ent.isDirectory()) out.push(...listFiles(full));
+    else out.push(path.relative(root, full).split(path.sep).join("/"));
+  }
+  return out;
+}
+
+for (const f of listFiles(path.join(root, "media/videos"))) {
+  if (f.endsWith(".mp4") && !usedGalleryFiles.has(f)) {
+    errors.push(`Orphaned video not listed in config.js: ${f}`);
+  }
+}
+for (const f of listFiles(path.join(root, "media/photos/web"))) {
+  if (f.endsWith("-sm.webp") && !usedGalleryFiles.has(f)) {
+    errors.push(`Orphaned photo thumbnail not listed in config.js: ${f}`);
+  }
+}
 
 if (errors.length) {
   console.error("Config check failed with " + errors.length + " error(s):");
@@ -90,4 +123,4 @@ if (errors.length) {
   process.exit(1);
 }
 
-console.log("Config OK");
+console.log(`Config OK (${C.gallery.items.length} gallery items, 0 missing/orphaned files)`);

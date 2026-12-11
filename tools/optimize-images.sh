@@ -3,13 +3,13 @@ set -euo pipefail
 
 if [ "$#" -lt 2 ]; then
   echo "Usage: ./tools/optimize-images.sh <input-image> <slug>"
-  echo "Example: ./tools/optimize-images.sh \"kinza gallary/new-photo.jpeg\" belt-exam-2026"
+  echo "Example: ./tools/optimize-images.sh \"media/photos/originals/belt-exam-2026.jpeg\" belt-exam-2026"
   exit 1
 fi
 
 INPUT="$1"
 SLUG="$2"
-OUT_DIR="assets/gallery/photos"
+OUT_DIR="media/photos/web"
 mkdir -p "$OUT_DIR"
 
 if command -v cwebp >/dev/null 2>&1; then

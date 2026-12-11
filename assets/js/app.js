@@ -323,7 +323,7 @@
       panelEl.innerHTML = `
         <div class="prog-panel">
           <div class="prog-img-wrap">
-            <img src="${esc(prog.image)}" width="800" height="1067" loading="lazy" alt="${esc(t(prog.name))}">
+            <img src="${esc(prog.image)}" width="800" height="1067" loading="lazy" decoding="async" alt="${esc(t(prog.name))}">
           </div>
           <div>
             <span class="prog-badge">${esc(t(C.text.classes.forLabel))} ${esc(t(prog.forWho))}</span>
@@ -731,7 +731,7 @@
               .map(
                 (c) => `
               <article class="media-card">
-                <img src="${esc(c.image)}" width="800" height="600" loading="lazy" alt="${esc(t(c.title))}">
+                <img src="${esc(c.image)}" width="800" height="600" loading="lazy" decoding="async" alt="${esc(t(c.title))}">
                 <div class="media-card-body">
                   <h3>${esc(t(c.title))}</h3>
                   <p>${esc(t(c.text))}</p>
@@ -765,7 +765,7 @@
                 const imgSrc = it.type === "video" ? it.poster : it.thumb || it.src;
                 return `
                   <a href="gallery.html?cat=tournament" target="_blank" rel="noopener" class="media-card">
-                    <img src="${esc(encodeURI(imgSrc))}" width="600" height="450" loading="lazy" alt="${esc(t(it.title))}">
+                    <img src="${esc(encodeURI(imgSrc))}" width="600" height="450" loading="lazy" decoding="async" alt="${esc(t(it.title))}">
                     <div class="media-card-body">
                       <h3>${esc(t(it.title))}</h3>
                       <p>${it.type === "video" ? esc(t(C.text.galleryPage.videoTag)) : "Photo"}</p>
@@ -832,7 +832,7 @@
       el.innerHTML = C.homeGallery
         .map(
           (src, idx) =>
-            `<a href="gallery.html" target="_blank" rel="noopener"><img src="${esc(encodeURI(src))}" width="600" height="750" loading="lazy" alt="Kinza Martial Arts photo ${idx + 1}"></a>`
+            `<a href="gallery.html" target="_blank" rel="noopener"><img src="${esc(encodeURI(src))}" width="600" height="750" loading="lazy" decoding="async" alt="Kinza Martial Arts photo ${idx + 1}"></a>`
         )
         .join("");
     }

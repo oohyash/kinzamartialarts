@@ -5,32 +5,31 @@
 // 1. Edit ONLY the text between quotes ("...").
 // 2. Keep all commas (,) and brackets ({ } [ ]) in place.
 // 3. Every text block has 3 languages:
-//      en = English
-//      hi = Hindi (हिंदी)
-//      mr = Marathi (मराठी)
+//      en = English | hi = Hindi (हिंदी) | mr = Marathi (मराठी)
 // 4. The order of items in lists (programs, reviews, gallery photos/videos)
 //    is the exact order shown on the website.
-// 5. To hide a gallery photo or video without deleting it, set hidden: true
+// 5. To hide any gallery item without deleting it, add:  hidden: true
 // 6. After editing, run:  node tools/check-config.mjs  to check for mistakes.
 // ============================================================================
 
 window.KINZA = {
-  // Default language when someone visits for the first time ("en", "hi", or "mr")
+  // --------------------------------------------------------------------------
+  // 1. SITE & LANGUAGE SETTINGS
+  // --------------------------------------------------------------------------
   defaultLanguage: "en",
-
-  // 3-block language switcher shown in the top bar
   languages: [
     { code: "en", label: "EN" },
     { code: "hi", label: "हिं" },
     { code: "mr", label: "मरा" }
   ],
-
   site: {
     name: "Kinza Martial Arts",
     url: "https://kinzamartialarts.in"
   },
 
-  // Contact, Social & Google Maps details
+  // --------------------------------------------------------------------------
+  // 2. CONTACT, SOCIAL, MAPS & UPI PAYMENT
+  // --------------------------------------------------------------------------
   contact: {
     coachName: "Sensei Mohin Bagwan",
     phone: "9657254749",
@@ -39,9 +38,9 @@ window.KINZA = {
     instagramUrl: "https://www.instagram.com/k_fitness4749?utm_source=qr&cnvx=MmswYzBqaHl5bW92",
     instagramHandle: "@k_fitness4749",
     address: {
-      en: "Pimpri-Chinchwad, Pune, Maharashtra",
-      hi: "पिंपरी-चिंचवड, पुणे, महाराष्ट्र",
-      mr: "पिंपरी-चिंचवड, पुणे, महाराष्ट्र"
+      en: "Talegaon, Pune, Maharashtra",
+      hi: "तलेगांव, पुणे, महाराष्ट्र",
+      mr: "तळेगाव, पुणे, महाराष्ट्र"
     },
     // Paste your Google Maps embed link (src="...") inside quotes below when ready:
     mapEmbedUrl: "",
@@ -51,20 +50,17 @@ window.KINZA = {
     googleReviewUrl: ""
   },
 
-  // UPI Fee Payment details (QR only loads when visitor clicks Pay Fees)
   payment: {
     upiId: "9657254749@ptyes",
     payeeName: "Kinza Martial Arts",
-    qrImage: "assets/img/upi-qr.webp"
+    qrImage: "assets/img/brand/upi-qr.webp"
   },
 
   freeTrialDays: 2,
 
-  // "en" = Admission WhatsApp message is always in English (easy to read)
-  // "auto" = Admission WhatsApp message uses the visitor's selected language
+  // "en" = WhatsApp admission message in English | "auto" = selected language
   formMessageLanguage: "en",
 
-  // Ready-made WhatsApp message templates
   whatsappMessages: {
     general: "Hi Kinza Martial Arts! I want to know more about your classes.",
     trial: "Hi Kinza Martial Arts! I want to book my 2-Day FREE Trial class.",
@@ -73,19 +69,23 @@ window.KINZA = {
     report: "Hi Sensei! Please share my child's progress report."
   },
 
-  // Main website images
+  // --------------------------------------------------------------------------
+  // 3. MAIN WEBSITE IMAGES
+  // --------------------------------------------------------------------------
   images: {
-    logo: "assets/img/logo.webp",
-    heroDesktop: "assets/img/hero-1600.webp",
-    heroDesktopSmall: "assets/img/hero-1000.webp",
-    heroMobile: "assets/img/hero-m.webp",
-    coach: "assets/img/coach.webp",
-    duoGirl: "assets/img/duo-girl.webp",
-    duoBoy: "assets/img/duo-boy.webp",
-    instaQr: "assets/img/insta-qr.webp"
+    logo: "assets/img/brand/logo.webp",
+    heroDesktop: "assets/img/home/hero-1600.webp",
+    heroDesktopSmall: "assets/img/home/hero-1000.webp",
+    heroMobile: "assets/img/home/hero-m.webp",
+    coach: "assets/img/home/coach.webp",
+    duoGirl: "assets/img/home/duo-girl.webp",
+    duoBoy: "assets/img/home/duo-boy.webp",
+    instaQr: "assets/img/brand/insta-qr.webp"
   },
 
-  // All page titles, buttons, headings, and form labels
+  // --------------------------------------------------------------------------
+  // 4. ALL PAGE TEXT & TRANSLATIONS (EN / HI / MR)
+  // --------------------------------------------------------------------------
   text: {
     meta: {
       homeTitle: {
@@ -94,9 +94,9 @@ window.KINZA = {
         mr: "Kinza Martial Arts | कराटे, किकबॉक्सिंग, बॉक्सिंग आणि MMA"
       },
       homeDesc: {
-        en: "Train with Sensei Mohin Bagwan. Karate, Kickboxing, Boxing, MMA & Self-Defence for kids and adults. Book your 2-day free trial today.",
-        hi: "सेंसेई मोहीन बागवान के साथ कराटे, किकबॉक्सिंग, बॉक्सिंग, MMA और सेल्फ-डिफेन्स सीखें। आज ही 2 दिन का फ्री ट्रायल बुक करें।",
-        mr: "सेन्सेई मोहीन बागवान यांच्यासोबत कराटे, किकबॉक्सिंग, बॉक्सिंग, MMA आणि स्वसंरक्षण शिका. आजच 2 दिवसांचा मोफत ट्रायल बुक करा."
+        en: "Train with Sensei Mohin Bagwan in Talegaon, Pune. Karate, Kickboxing, Boxing, MMA & Self-Defence for kids and adults. Book your 2-day free trial.",
+        hi: "तलेगांव, पुणे में सेंसेई मोहीन बागवान के साथ कराटे, किकबॉक्सिंग, बॉक्सिंग, MMA और सेल्फ-डिफेन्स सीखें। 2 दिन का फ्री ट्रायल बुक करें।",
+        mr: "तळेगाव, पुणे येथे सेन्सेई मोहीन बागवान यांच्यासोबत कराटे, किकबॉक्सिंग, बॉक्सिंग, MMA आणि स्वसंरक्षण शिका. 2 दिवसांचा मोफत ट्रायल बुक करा."
       },
       galleryTitle: {
         en: "Gallery — Photos & Videos | Kinza Martial Arts",
@@ -135,11 +135,6 @@ window.KINZA = {
     },
 
     hero: {
-      eyebrow: {
-        en: "Karate • Kickboxing • Boxing • MMA • Self-Defence",
-        hi: "कराटे • किकबॉक्सिंग • बॉक्सिंग • MMA • सेल्फ-डिफेन्स",
-        mr: "कराटे • किकबॉक्सिंग • बॉक्सिंग • MMA • स्वसंरक्षण"
-      },
       title: {
         en: "KINZA MARTIAL ARTS",
         hi: "KINZA MARTIAL ARTS",
@@ -297,9 +292,9 @@ window.KINZA = {
       eyebrow: { en: "PHOTOS & VIDEOS", hi: "फोटो और वीडियो", mr: "फोटो आणि व्हिडिओ" },
       title: { en: "Inside Kinza Dojo", hi: "Kinza Dojo की झलक", mr: "Kinza Dojo मधील क्षण" },
       sub: {
-        en: "Training clips, kids' fun days, tournaments, and our dojo photos — all organized in a separate gallery tab.",
-        hi: "ट्रेनिंग क्लिप्स, बच्चों के फन डेज़, टूर्नामेंट और डोजो की तस्वीरें अलग गैलरी टैब में देखें।",
-        mr: "सराव व्हिडिओ, मुलांचे मजेदार दिवस, स्पर्धा आणि क्लासचे फोटो स्वतंत्र गॅलरी टॅबमध्ये पहा."
+        en: "Trophies, cage fights, training clips, kids' fun days, and dojo photos — all organized in a separate gallery tab.",
+        hi: "ट्रॉफी, केज फाइट्स, ट्रेनिंग क्लिप्स, बच्चों के फन डेज़ और डोजो की तस्वीरें अलग गैलरी टैब में देखें।",
+        mr: "ट्रॉफी, स्पर्धा सामने, सराव व्हिडिओ, मुलांचे मजेदार दिवस आणि क्लासचे फोटो स्वतंत्र गॅलरी टॅबमध्ये पहा."
       },
       btn: { en: "Open Full Gallery ↗", hi: "पूरी गैलरी खोलें ↗", mr: "संपूर्ण गॅलरी उघडा ↗" }
     },
@@ -337,7 +332,7 @@ window.KINZA = {
       callLabel: { en: "Call", hi: "कॉल करें", mr: "कॉल करा" },
       waLabel: { en: "WhatsApp", hi: "WhatsApp", mr: "WhatsApp" },
       emailLabel: { en: "Email", hi: "ईमेल", mr: "ईमेल" },
-      addressLabel: { en: "Address", hi: "पत्ता / पता", mr: "पत्ता" },
+      addressLabel: { en: "Address", hi: "पता", mr: "पत्ता" },
       mapSoonTitle: { en: "Google Maps Location", hi: "Google मैप्स लोकेशन", mr: "Google मॅप्स लोकेशन" },
       mapSoonText: {
         en: "Map link coming soon. Message us on WhatsApp for exact directions.",
@@ -350,9 +345,9 @@ window.KINZA = {
 
     footer: {
       tagline: {
-        en: "Building confidence, discipline, and self-defence in Pimpri-Chinchwad.",
-        hi: "आत्मविश्वास, अनुशासन और आत्मरक्षा का प्रशिक्षण।",
-        mr: "आत्मविश्वास, शिस्त आणि स्वसंरक्षणाचे प्रशिक्षण."
+        en: "Building confidence, discipline, and self-defence in Talegaon, Pune.",
+        hi: "तलेगांव, पुणे में आत्मविश्वास, अनुशासन और आत्मरक्षा का प्रशिक्षण।",
+        mr: "तळेगाव, पुणे येथे आत्मविश्वास, शिस्त आणि स्वसंरक्षणाचे प्रशिक्षण."
       },
       linksTitle: { en: "Quick Links", hi: "त्वरित लिंक", mr: "महत्त्वाच्या लिंक्स" },
       contactTitle: { en: "Reach Us", hi: "संपर्क", mr: "संपर्क" },
@@ -407,9 +402,9 @@ window.KINZA = {
     galleryPage: {
       title: { en: "Kinza Gallery", hi: "Kinza गैलरी", mr: "Kinza गॅलरी" },
       sub: {
-        en: "Real photos and training videos from our classes, fun activities, and tournaments.",
-        hi: "हमारी क्लासेस, फन डेज़ और टूर्नामेंट के असली फोटो और वीडियो।",
-        mr: "आमच्या क्लासेस, मजेदार उपक्रम आणि स्पर्धांचे खरे फोटो आणि व्हिडिओ."
+        en: "Real photos and training videos from our classes, tournaments, trophy wins, and fun events.",
+        hi: "हमारी क्लासेस, टूर्नामेंट, ट्रॉफी जीत और फन इवेंट्स के असली फोटो और वीडियो।",
+        mr: "आमच्या क्लासेस, स्पर्धा, ट्रॉफी विजेतेपद आणि मजेदार उपक्रमांचे खरे फोटो आणि व्हिडिओ."
       },
       videoTag: { en: "Video", hi: "वीडियो", mr: "व्हिडिओ" },
       backHome: { en: "← Back to Home", hi: "← होम पर जाएं", mr: "← मुख्यपृष्ठावर जा" },
@@ -438,7 +433,6 @@ window.KINZA = {
         hi: "प्रवेश प्रक्रिया पूरी करने के लिए कृपया WhatsApp में Send बटन दबाएं।",
         mr: "प्रवेश प्रक्रिया पूर्ण करण्यासाठी कृपया WhatsApp मधील Send बटण दाबा."
       },
-      // Step 1 fields
       fullName: { en: "Student Full Name *", hi: "छात्र का पूरा नाम *", mr: "विद्यार्थ्याचे पूर्ण नाव *" },
       fullNamePh: { en: "First, Middle & Last Name", hi: "पूरा नाम लिखें", mr: "पूर्ण नाव लिहा" },
       gender: { en: "Gender *", hi: "लिंग *", mr: "लिंग *" },
@@ -454,7 +448,6 @@ window.KINZA = {
       experience: { en: "Prior Martial Arts Experience", hi: "क्या पहले मार्शल आर्ट्स सीखा है?", mr: "पूर्वी मार्शल आर्ट्स शिकला आहात का?" },
       prevBelt: { en: "Previous Belt (if any)", hi: "पिछला बेल्ट (यदि कोई हो)", mr: "मागील बेल्ट (असल्यास)" },
       prevBeltPh: { en: "e.g. Yellow Belt / None", hi: "जैसे येलो बेल्ट / कोई नहीं", mr: "उदा. येलो बेल्ट / नाही" },
-      // Step 2 fields
       guardianName: { en: "Parent / Guardian Name *", hi: "माता-पिता / अभिभावक का नाम *", mr: "पालकांचे नाव *" },
       guardianHint: { en: "(Required for students under 18. Adults can write their own name.)", hi: "(18 वर्ष से कम उम्र के लिए आवश्यक। बड़े अपना नाम लिख सकते हैं।)", mr: "(18 वर्षांखालील विद्यार्थ्यांसाठी आवश्यक. मोठे स्वतःचे नाव लिहू शकतात.)" },
       mobile: { en: "Mobile Number *", hi: "मोबाइल नंबर *", mr: "मोबाईल नंबर *" },
@@ -465,7 +458,6 @@ window.KINZA = {
       addressPh: { en: "Flat/House no, Area, City", hi: "मकान नंबर, इलाका, शहर", mr: "घर क्र., परिसर, शहर" },
       emgName: { en: "Emergency Contact Name *", hi: "आपातकालीन संपर्क का नाम *", mr: "आपत्कालीन संपर्काचे नाव *" },
       emgPhone: { en: "Emergency Contact Number *", hi: "आपातकालीन मोबाइल नंबर *", mr: "आपत्कालीन मोबाईल नंबर *" },
-      // Step 3 fields
       medQuestion: { en: "Does the student have any medical condition or injury? *", hi: "क्या छात्र को कोई स्वास्थ्य समस्या या चोट है? *", mr: "विद्यार्थ्याला काही आरोग्य समस्या किंवा दुखापत आहे का? *" },
       no: { en: "No", hi: "नहीं", mr: "नाही" },
       yes: { en: "Yes", hi: "हाँ", mr: "होय" },
@@ -500,7 +492,9 @@ window.KINZA = {
     }
   },
 
-  // 5 Training Programs (edit text or reorder as needed)
+  // --------------------------------------------------------------------------
+  // 5. TRAINING PROGRAMS (5 MARTIAL ARTS)
+  // --------------------------------------------------------------------------
   programs: [
     {
       id: "karate",
@@ -559,9 +553,11 @@ window.KINZA = {
     }
   ],
 
-  // Class Batches (times are 24-hour HH:MM for live IST status badge)
+  // --------------------------------------------------------------------------
+  // 6. CLASS BATCHES & FEE STRUCTURE
+  // --------------------------------------------------------------------------
   batches: {
-    days: [1, 2, 3, 4, 5, 6], // 1=Mon ... 6=Sat (0=Sun)
+    days: [1, 2, 3, 4, 5, 6],
     daysLabel: {
       en: "Monday to Saturday",
       hi: "सोमवार से शनिवार",
@@ -587,7 +583,6 @@ window.KINZA = {
     ]
   },
 
-  // Fee Structure
   fees: {
     plans: [
       {
@@ -622,7 +617,9 @@ window.KINZA = {
     }
   },
 
-  // Belt Grading Ladder (8 levels)
+  // --------------------------------------------------------------------------
+  // 7. BELTS, ACHIEVEMENTS & PROGRESS REPORT
+  // --------------------------------------------------------------------------
   belts: [
     {
       color: "#f4f4f5",
@@ -675,7 +672,6 @@ window.KINZA = {
     }
   ],
 
-  // Achievements & Stats
   achievements: {
     stats: [
       { value: 100, suffix: "+", label: { en: "Happy Students", hi: "खुश छात्र", mr: "आनंदी विद्यार्थी" } },
@@ -685,36 +681,35 @@ window.KINZA = {
     ],
     cards: [
       {
-        image: "assets/img/ach-trophy.webp",
-        title: { en: "Trophies & Medals", hi: "ट्रॉफी और पदक", mr: "ट्रॉफी आणि पदके" },
+        image: "media/photos/web/awards-championship-trophy-trio-sm.webp",
+        title: { en: "Championship Trophies & Medals", hi: "चैंपियनशिप ट्रॉफी और पदक", mr: "चॅम्पियनशिप ट्रॉफी आणि पदके" },
         text: {
-          en: "Students compete in inter-club and district events with real confidence.",
-          hi: "छात्र पूरे आत्मविश्वास के साथ प्रतियोगिताओं में हिस्सा लेते हैं।",
-          mr: "विद्यार्थी आत्मविश्वासाने स्पर्धांमध्ये भाग घेऊन यश मिळवतात."
+          en: "Kinza students win trophies and medals in district and state championships.",
+          hi: "Kinza के छात्र जिला और राज्य स्तरीय प्रतियोगिताओं में ट्रॉफी और पदक जीतते हैं।",
+          mr: "Kinza चे विद्यार्थी जिल्हा आणि राज्यस्तरीय स्पर्धांमध्ये ट्रॉफी व पदके जिंकतात."
         }
       },
       {
-        image: "assets/img/ach-certificate.webp",
-        title: { en: "Official Belt Certificates", hi: "आधिकारिक बेल्ट प्रमाणपत्र", mr: "अधिकृत बेल्ट प्रमाणपत्रे" },
+        image: "media/photos/web/awards-certificates-team-sm.webp",
+        title: { en: "Official Certificates & Winners", hi: "आधिकारिक प्रमाणपत्र और विजेता", mr: "अधिकृत प्रमाणपत्रे आणि विजेते" },
         text: {
-          en: "Every passed belt exam comes with a signed certificate and new belt.",
-          hi: "हर बेल्ट परीक्षा पास करने पर नया बेल्ट और प्रमाणपत्र मिलता है।",
-          mr: "प्रत्येक बेल्ट परीक्षा उत्तीर्ण झाल्यावर नवीन बेल्ट व प्रमाणपत्र मिळते."
+          en: "Students earn signed championship certificates and belt grading awards.",
+          hi: "छात्रों को आधिकारिक चैंपियनशिप प्रमाणपत्र और बेल्ट ग्रेडिंग पुरस्कार मिलते हैं।",
+          mr: "विद्यार्थ्यांना अधिकृत स्पर्धा प्रमाणपत्रे आणि बेल्ट पुरस्कार मिळतात."
         }
       },
       {
-        image: "assets/gallery/photos/kids-team-coach-sm.webp",
-        title: { en: "Team Spirit & Discipline", hi: "टीम भावना और अनुशासन", mr: "संघभावना आणि शिस्त" },
+        image: "media/photos/web/awards-girls-medal-ceremony-sm.webp",
+        title: { en: "Winning Spirit & Confidence", hi: "जीत का जज़्बा और आत्मविश्वास", mr: "जिंकण्याची जिद्द आणि आत्मविश्वास" },
         text: {
-          en: "Every student gets personal attention from Sensei Mohin Bagwan.",
-          hi: "सेंसेई मोहीन बागवान हर छात्र पर व्यक्तिगत ध्यान देते हैं।",
-          mr: "सेन्सेई मोहीन बागवान प्रत्येक विद्यार्थ्याकडे वैयक्तिक लक्ष देतात."
+          en: "Both boys and girls compete with courage and personal guidance from Sensei.",
+          hi: "लड़के और लड़कियां सेंसेई के मार्गदर्शन में पूरे साहस से मुकाबला करते हैं।",
+          mr: "मुले आणि मुली सेन्सेईंच्या मार्गदर्शनाखाली धैर्याने स्पर्धेत उतरतात."
         }
       }
     ]
   },
 
-  // Sample Progress Report Card
   progressReport: {
     studentLabel: { en: "Sample Student Report", hi: "सैंपल प्रोग्रेस रिपोर्ट", mr: "नमुना प्रगती अहवाल" },
     belt: { en: "Yellow Belt • Kids Batch", hi: "पीला बेल्ट • बच्चों का बैच", mr: "पिवळा बेल्ट • मुलांची बॅच" },
@@ -733,7 +728,9 @@ window.KINZA = {
     }
   },
 
-  // Parent & Student Testimonials
+  // --------------------------------------------------------------------------
+  // 8. TESTIMONIALS, QUOTES, FAQ & RULES
+  // --------------------------------------------------------------------------
   testimonials: [
     {
       name: { en: "Sneha Kulkarni", hi: "स्नेहा कुलकर्णी", mr: "स्नेहा कुलकर्णी" },
@@ -797,7 +794,6 @@ window.KINZA = {
     }
   ],
 
-  // Inspirational Quotes (2 shown in About & Quote Banner)
   quotes: [
     {
       text: {
@@ -817,7 +813,6 @@ window.KINZA = {
     }
   ],
 
-  // Frequently Asked Questions (8 items)
   faq: [
     {
       q: { en: "What is the right age to start?", hi: "शुरू करने की सही उम्र क्या है?", mr: "सुरुवात करण्यासाठी योग्य वय काय आहे?" },
@@ -853,7 +848,6 @@ window.KINZA = {
     }
   ],
 
-  // Rules & Regulations (10 rules from official sheet, text inside dropdown)
   rules: [
     {
       en: "1. Students with any health problem or medical condition must attach a doctor's NOC.",
@@ -913,7 +907,6 @@ window.KINZA = {
     mr: "मी वरील सर्व नियम आणि अटी वाचल्या आहेत आणि मला प्रवेशास कोणतीही हरकत नाही."
   },
 
-  // Admission Form Dropdown Options
   formOptions: {
     genders: [
       { value: "Male", label: { en: "Male", hi: "पुरुष / लड़का", mr: "पुरुष / मुलगा" } },
@@ -945,351 +938,485 @@ window.KINZA = {
     ]
   },
 
-  // 3 teaser images shown on Home Page Gallery block (full gallery opens in new tab)
+  // --------------------------------------------------------------------------
+  // 9. HOME GALLERY TEASER (3 FOREFRONT IMAGES)
+  // --------------------------------------------------------------------------
   homeGallery: [
-    "assets/gallery/photos/dojo-equipment-sm.webp",
-    "assets/gallery/photos/kids-celebration-sm.webp",
-    "assets/gallery/photos/dojo-front-sm.webp"
+    "media/photos/web/tournament-coach-cage-corner-sm.webp",
+    "media/photos/web/awards-championship-trophy-trio-sm.webp",
+    "media/photos/web/dojo-training-arena-gear-sm.webp"
   ],
 
-  // Full Gallery Tab Configuration (drag/reorder items below to arrange them)
+  // --------------------------------------------------------------------------
+  // 10. FULL GALLERY PAGE (26 PHOTOS + 37 VIDEOS = 63 ITEMS)
+  // --------------------------------------------------------------------------
   gallery: {
     categories: [
       { id: "all", label: { en: "All", hi: "सभी", mr: "सर्व" } },
+      { id: "awards", label: { en: "Trophies & Medals", hi: "ट्रॉफी और पदक", mr: "ट्रॉफी आणि पदके" } },
+      { id: "tournament", label: { en: "Events & Tournaments", hi: "इवेंट्स और टूर्नामेंट", mr: "स्पर्धा आणि उपक्रम" } },
       { id: "photos", label: { en: "Photos", hi: "फोटो", mr: "फोटो" } },
       { id: "videos", label: { en: "Videos", hi: "वीडियो", mr: "व्हिडिओ" } },
       { id: "kids", label: { en: "Kids", hi: "बच्चे", mr: "मुले" } },
       { id: "adults", label: { en: "Adults", hi: "बड़े", mr: "मोठे" } },
       { id: "training", label: { en: "Training", hi: "ट्रेनिंग", mr: "सराव" } },
       { id: "fun", label: { en: "Fun Days", hi: "फन डेज़", mr: "मजेदार दिवस" } },
-      { id: "tournament", label: { en: "Events & Tournaments", hi: "इवेंट्स और टूर्नामेंट", mr: "स्पर्धा आणि उपक्रम" } },
       { id: "dojo", label: { en: "Our Dojo", hi: "हमारा डोजो", mr: "आमचा डोजो" } }
     ],
 
-    // Order here = exact display order in gallery.html
+    // Order here = exact display order in gallery.html (Best forefront items first)
     items: [
-      // --- TOP FEATURED PHOTOS ---
+      // --- FOREFRONT SHOWCASE (TOP 12) ---
       {
         type: "image",
-        src: "assets/gallery/photos/girl-stance.webp",
-        thumb: "assets/gallery/photos/girl-stance-sm.webp",
+        src: "media/photos/web/tournament-coach-cage-corner.webp",
+        thumb: "media/photos/web/tournament-coach-cage-corner-sm.webp",
+        title: { en: "Sensei Guiding Fighter in Cage Corner", hi: "केज कॉर्नर में फाइटर का मार्गदर्शन करते सेंसेई", mr: "केज कॉर्नरमध्ये खेळाडूला मार्गदर्शन करताना सेन्सेई" },
+        cats: ["tournament", "kids"]
+      },
+      {
+        type: "image",
+        src: "media/photos/web/awards-championship-trophy-trio.webp",
+        thumb: "media/photos/web/awards-championship-trophy-trio-sm.webp",
+        title: { en: "5th Championship Trophy & Certificates", hi: "5वीं चैंपियनशिप ट्रॉफी और प्रमाणपत्र", mr: "5 वी चॅम्पियनशिप ट्रॉफी आणि प्रमाणपत्रे" },
+        cats: ["awards", "kids", "tournament"]
+      },
+      {
+        type: "image",
+        src: "media/photos/web/awards-certificates-team.webp",
+        thumb: "media/photos/web/awards-certificates-team-sm.webp",
+        title: { en: "Phoenix Fight Championship Winners with Sensei", hi: "फीनिक्स फाइट चैंपियनशिप विजेता और सेंसेई", mr: "फिनिक्स फाईट चॅम्पियनशिप विजेते आणि सेन्सेई" },
+        cats: ["awards", "kids", "dojo"]
+      },
+      {
+        type: "image",
+        src: "media/photos/web/tournament-referee-winner-mat.webp",
+        thumb: "media/photos/web/tournament-referee-winner-mat-sm.webp",
+        title: { en: "Victory Hand Raised on Tournament Mat", hi: "टूर्नामेंट मैट पर जीत का ऐलान", mr: "स्पर्धा मॅटवर विजयाची घोषणा" },
+        cats: ["tournament", "awards", "kids"]
+      },
+      {
+        type: "video",
+        src: "media/videos/tournaments/cage-kickboxing-bout.mp4",
+        poster: "media/videos/posters/cage-kickboxing-bout.webp",
+        title: { en: "Cage Kickboxing Tournament Fight", hi: "केज किकबॉक्सिंग टूर्नामेंट फाइट", mr: "केज किकबॉक्सिंग स्पर्धा सामना" },
+        cats: ["tournament", "kids", "training"]
+      },
+      {
+        type: "video",
+        src: "media/videos/tournaments/cage-fighter-walkout-warmup.mp4",
+        poster: "media/videos/posters/cage-fighter-walkout-warmup.webp",
+        title: { en: "Fighter Cage Walkout & Warm-Up", hi: "केज फाइट से पहले वार्म-अप", mr: "केज सामन्यापूर्वी वॉर्म-अप" },
+        cats: ["tournament", "adults", "training"]
+      },
+      {
+        type: "image",
+        src: "media/photos/web/awards-girls-medal-ceremony.webp",
+        thumb: "media/photos/web/awards-girls-medal-ceremony-sm.webp",
+        title: { en: "Girls Receiving Championship Medals", hi: "चैंपियनशिप मेडल प्राप्त करती छात्राएं", mr: "स्पर्धा पदक स्वीकारताना विद्यार्थिनी" },
+        cats: ["awards", "kids", "tournament"]
+      },
+      {
+        type: "image",
+        src: "media/photos/web/awards-phoenix-cage-medalists.webp",
+        thumb: "media/photos/web/awards-phoenix-cage-medalists-sm.webp",
+        title: { en: "Medalists & Sensei Inside Fighting Cage", hi: "फाइटिंग केज में मेडल विजेता और सेंसेई", mr: "फायटिंग केजमध्ये पदक विजेते व सेन्सेई" },
+        cats: ["awards", "tournament", "kids"]
+      },
+      {
+        type: "image",
+        src: "media/photos/web/tournament-girl-karate-stance.webp",
+        thumb: "media/photos/web/tournament-girl-karate-stance-sm.webp",
         title: { en: "Focused Karate Stance — Outdoor Event", hi: "कराटे स्टांस — आउटडोर इवेंट", mr: "कराटे स्टान्स — बाहेरील उपक्रम" },
-        cats: ["kids", "tournament", "training"],
-        hidden: false
+        cats: ["kids", "tournament", "training"]
+      },
+      {
+        type: "video",
+        src: "media/videos/tournaments/championship-mat-kickboxing-bout.mp4",
+        poster: "media/videos/posters/championship-mat-kickboxing-bout.webp",
+        title: { en: "Championship Mat Kickboxing Bout", hi: "चैंपियनशिप मैट किकबॉक्सिंग मुकाबला", mr: "चॅम्पियनशिप मॅट किकबॉक्सिंग लढत" },
+        cats: ["tournament", "kids", "training"]
       },
       {
         type: "image",
-        src: "assets/gallery/photos/kids-team-coach.webp",
-        thumb: "assets/gallery/photos/kids-team-coach-sm.webp",
+        src: "media/photos/web/dojo-coach-and-kids-team.webp",
+        thumb: "media/photos/web/dojo-coach-and-kids-team-sm.webp",
         title: { en: "Sensei Mohin Bagwan with Young Martial Artists", hi: "सेंसेई मोहीन बागवान और युवा छात्र", mr: "सेन्सेई मोहीन बागवान आणि विद्यार्थी" },
-        cats: ["kids", "dojo"],
-        hidden: false
+        cats: ["kids", "dojo"]
       },
       {
         type: "image",
-        src: "assets/gallery/photos/dojo-equipment.webp",
-        thumb: "assets/gallery/photos/dojo-equipment-sm.webp",
+        src: "media/photos/web/dojo-training-arena-gear.webp",
+        thumb: "media/photos/web/dojo-training-arena-gear-sm.webp",
         title: { en: "Kinza Dojo Training Arena & Gear", hi: "Kinza डोजो और ट्रेनिंग उपकरण", mr: "Kinza डोजो आणि सराव साहित्य" },
-        cats: ["dojo", "training"],
-        hidden: false
+        cats: ["dojo", "training"]
+      },
+
+      // --- MORE TROPHIES & MEDAL WINNERS ---
+      {
+        type: "image",
+        src: "media/photos/web/awards-yellow-belt-trophy-winner.webp",
+        thumb: "media/photos/web/awards-yellow-belt-trophy-winner-sm.webp",
+        title: { en: "Yellow Belt Champion with Gold Medal & Trophy", hi: "गोल्ड मेडल और ट्रॉफी के साथ येलो बेल्ट चैंपियन", mr: "सुवर्णपदक आणि ट्रॉफीसह येलो बेल्ट चॅम्पियन" },
+        cats: ["awards", "kids"]
       },
       {
         type: "image",
-        src: "assets/gallery/photos/dojo-front.webp",
-        thumb: "assets/gallery/photos/dojo-front-sm.webp",
-        title: { en: "Kinza Martial Arts Academy Entrance", hi: "Kinza Martial Arts अकादमी प्रवेश", mr: "Kinza Martial Arts अ‍ॅकॅडमी प्रवेशद्वार" },
-        cats: ["dojo"],
-        hidden: false
+        src: "media/photos/web/awards-siblings-with-trophy.webp",
+        thumb: "media/photos/web/awards-siblings-with-trophy-sm.webp",
+        title: { en: "Proud Trophy Moment at Kinza Dojo", hi: "डोजो में ट्रॉफी के साथ गर्व का पल", mr: "डोजोमध्ये ट्रॉफीसह अभिमानाचा क्षण" },
+        cats: ["awards", "kids"]
+      },
+      {
+        type: "image",
+        src: "media/photos/web/awards-young-boy-trophy.webp",
+        thumb: "media/photos/web/awards-young-boy-trophy-sm.webp",
+        title: { en: "Medal & Championship Trophy Winner", hi: "मेडल और चैंपियनशिप ट्रॉफी विजेता", mr: "पदक आणि चॅम्पियनशिप ट्रॉफी विजेता" },
+        cats: ["awards", "kids"]
+      },
+      {
+        type: "image",
+        src: "media/photos/web/awards-teen-fighter-medal.webp",
+        thumb: "media/photos/web/awards-teen-fighter-medal-sm.webp",
+        title: { en: "Silver Medalist at State Championship", hi: "राज्य चैंपियनशिप में रजत पदक विजेता", mr: "राज्य स्पर्धेत रौप्य पदक विजेता" },
+        cats: ["awards", "tournament", "kids"]
+      },
+      {
+        type: "image",
+        src: "media/photos/web/awards-young-karate-medalist.webp",
+        thumb: "media/photos/web/awards-young-karate-medalist-sm.webp",
+        title: { en: "Young Karateka Showing Gold Medal", hi: "गोल्ड मेडल दिखाता युवा कराटे छात्र", mr: "सुवर्णपदक दाखवणारा युवा कराटे खेळाडू" },
+        cats: ["awards", "kids"]
+      },
+      {
+        type: "image",
+        src: "media/photos/web/awards-state-championship-cup.webp",
+        thumb: "media/photos/web/awards-state-championship-cup-sm.webp",
+        title: { en: "Matoshree Chashak Championship Trophy", hi: "मातोश्री चषक चैंपियनशिप ट्रॉफी", mr: "मातोश्री चषक चॅम्पियनशिप ट्रॉफी" },
+        cats: ["awards", "dojo"]
+      },
+      {
+        type: "image",
+        src: "media/photos/web/awards-toddler-holding-trophy.webp",
+        thumb: "media/photos/web/awards-toddler-holding-trophy-sm.webp",
+        title: { en: "Little Champ Holding Big Trophy", hi: "बड़ी ट्रॉफी थामे नन्हा चैंपियन", mr: "मोठी ट्रॉफी घेतलेला छोटा चॅम्पियन" },
+        cats: ["awards", "kids", "fun"]
+      },
+      {
+        type: "image",
+        src: "media/photos/web/awards-coach-athlete-felicitation.webp",
+        thumb: "media/photos/web/awards-coach-athlete-felicitation-sm.webp",
+        title: { en: "Sensei Honouring Fighter at Dojo", hi: "डोजो में फाइटर का सम्मान करते सेंसेई", mr: "डोजोमध्ये खेळाडूचा सत्कार करताना सेन्सेई" },
+        cats: ["awards", "adults", "dojo"]
       },
 
-      // --- TOP FEATURED VIDEOS ---
+      // --- TOURNAMENT ACTION & BOUTS ---
+      {
+        type: "image",
+        src: "media/photos/web/tournament-cage-bout-winner.webp",
+        thumb: "media/photos/web/tournament-cage-bout-winner-sm.webp",
+        title: { en: "Cage Bout Winner Under Indian Flag", hi: "तिरंगे के नीचे केज फाइट विजेता", mr: "तिरंग्याखाली केज फाईट विजेता" },
+        cats: ["tournament", "awards", "kids"]
+      },
+      {
+        type: "image",
+        src: "media/photos/web/tournament-state-team-lineup.webp",
+        thumb: "media/photos/web/tournament-state-team-lineup-sm.webp",
+        title: { en: "Kinza Team Lineup at State Championship", hi: "राज्य चैंपियनशिप में Kinza टीम", mr: "राज्य स्पर्धेत Kinza संघ" },
+        cats: ["tournament", "kids"]
+      },
       {
         type: "video",
-        src: "kinza gallary/kinza training video 5.mp4",
-        poster: "assets/gallery/posters/training-5.webp",
+        src: "media/videos/tournaments/interclub-sparring-match-01.mp4",
+        poster: "media/videos/posters/interclub-sparring-match-01.webp",
         title: { en: "Kids Tournament Sparring Match", hi: "बच्चों का टूर्नामेंट स्पारिंग मैच", mr: "मुलांचा स्पर्धात्मक स्पारिंग सामना" },
-        cats: ["tournament", "kids", "training"],
-        hidden: false
+        cats: ["tournament", "kids", "training"]
       },
       {
         type: "video",
-        src: "kinza gallary/kinza training video 6.mp4",
-        poster: "assets/gallery/posters/training-6.webp",
+        src: "media/videos/tournaments/interclub-sparring-match-02.mp4",
+        poster: "media/videos/posters/interclub-sparring-match-02.webp",
         title: { en: "Inter-Club Sparring Bout", hi: "इंटर-क्लब स्पारिंग मुकाबला", mr: "इंटर-क्लब स्पारिंग लढत" },
-        cats: ["tournament", "kids", "training"],
-        hidden: false
+        cats: ["tournament", "kids", "training"]
       },
       {
         type: "video",
-        src: "kinza gallary/kinza training video 7.mp4",
-        poster: "assets/gallery/posters/training-7.webp",
-        title: { en: "Girls Championship Bout", hi: "लड़कियों का चैंपियनशिप मुकाबला", mr: "मुलींचा चॅम्पियनशिप सामना" },
-        cats: ["tournament", "kids", "training"],
-        hidden: false
+        src: "media/videos/tournaments/girls-championship-sparring.mp4",
+        poster: "media/videos/posters/girls-championship-sparring.webp",
+        title: { en: "Girls Championship Sparring Bout", hi: "लड़कियों का चैंपियनशिप मुकाबला", mr: "मुलींचा चॅम्पियनशिप सामना" },
+        cats: ["tournament", "kids", "training"]
       },
-      {
-        type: "video",
-        src: "kinza gallary/kinza training video 8.mp4",
-        poster: "assets/gallery/posters/training-8.webp",
-        title: { en: "Boxing Gloves Sparring Practice", hi: "बॉक्सिंग ग्लव्स स्पारिंग अभ्यास", mr: "बॉक्सिंग ग्लोव्हज स्पारिंग सराव" },
-        cats: ["kids", "training"],
-        hidden: false
-      },
-      {
-        type: "video",
-        src: "kinza gallary/kinza training video 9.mp4",
-        poster: "assets/gallery/posters/training-9.webp",
-        title: { en: "Partner Sparring Drill with Sensei", hi: "सेंसेई के साथ पार्टनर स्पारिंग ड्रिल", mr: "सेन्सेईंसोबत पार्टनर स्पारिंग सराव" },
-        cats: ["kids", "training"],
-        hidden: false
-      },
-
-      // --- MORE PHOTOS ---
       {
         type: "image",
-        src: "assets/gallery/photos/little-fighter.webp",
-        thumb: "assets/gallery/photos/little-fighter-sm.webp",
+        src: "media/photos/web/tournament-young-girl-block.webp",
+        thumb: "media/photos/web/tournament-young-girl-block-sm.webp",
         title: { en: "Young Karate Student Practicing Blocks", hi: "नन्हीं छात्रा का ब्लॉक अभ्यास", mr: "छोट्या विद्यार्थिनीचा ब्लॉक सराव" },
-        cats: ["kids", "tournament", "training"],
-        hidden: false
+        cats: ["kids", "tournament", "training"]
       },
       {
         type: "image",
-        src: "assets/gallery/photos/class-practice.webp",
-        thumb: "assets/gallery/photos/class-practice-sm.webp",
-        title: { en: "Group Training Session", hi: "समूह प्रशिक्षण सत्र", mr: "सामूहिक सराव सत्र" },
-        cats: ["kids", "tournament", "training"],
-        hidden: false
-      },
-      {
-        type: "image",
-        src: "assets/gallery/photos/kids-celebration.webp",
-        thumb: "assets/gallery/photos/kids-celebration-sm.webp",
-        title: { en: "Celebration Day with Sensei", hi: "सेंसेई के साथ सेलिब्रेशन डे", mr: "सेन्सेईंसोबत आनंदोत्सव दिवस" },
-        cats: ["kids", "fun", "dojo"],
-        hidden: false
-      },
-      {
-        type: "image",
-        src: "assets/gallery/photos/strong-kid.webp",
-        thumb: "assets/gallery/photos/strong-kid-sm.webp",
-        title: { en: "Future Champion Smile", hi: "नन्हा चैंपियन", mr: "भविष्यातील चॅम्पियन" },
-        cats: ["kids", "fun"],
-        hidden: false
-      },
-      {
-        type: "image",
-        src: "assets/gallery/photos/lunch-break.webp",
-        thumb: "assets/gallery/photos/lunch-break-sm.webp",
-        title: { en: "Team Lunch Break at Event", hi: "इवेंट के दौरान टीम लंच ब्रेक", mr: "स्पर्धेदरम्यान टीम जेवणाची सुट्टी" },
-        cats: ["kids", "tournament", "fun"],
-        hidden: false
-      },
-      {
-        type: "image",
-        src: "assets/gallery/photos/opening-day.webp",
-        thumb: "assets/gallery/photos/opening-day-sm.webp",
-        title: { en: "Academy Ribbon-Cutting Opening Day", hi: "अकादमी उद्घाटन दिवस", mr: "अ‍ॅकॅडमी उद्घाटन सोहळा" },
-        cats: ["dojo"],
-        hidden: false
+        src: "media/photos/web/tournament-outdoor-group-drill.webp",
+        thumb: "media/photos/web/tournament-outdoor-group-drill-sm.webp",
+        title: { en: "Outdoor Group Karate Session", hi: "आउटडोर समूह प्रशिक्षण सत्र", mr: "बाहेरील सामूहिक सराव सत्र" },
+        cats: ["kids", "tournament", "training"]
       },
 
-      // --- MORE TRAINING VIDEOS (KIDS & FOCUS PADS) ---
+      // --- ADULTS FITNESS, BOXING & MMA ---
       {
         type: "video",
-        src: "kinza gallary/kinza training video.mp4",
-        poster: "assets/gallery/posters/training-1.webp",
-        title: { en: "Focus Pad Punching Drill", hi: "फोकस पैड पंचिंग अभ्यास", mr: "फोकस पॅड पंचिंग सराव" },
-        cats: ["kids", "training"],
-        hidden: false
+        src: "media/videos/adults-fitness/adult-heavy-tire-flip.mp4",
+        poster: "media/videos/posters/adult-heavy-tire-flip.webp",
+        title: { en: "Adult Heavy Tire Strength Drill", hi: "एडल्ट हैवी टायर स्ट्रेंथ अभ्यास", mr: "प्रौढ हेवी टायर ताकद सराव" },
+        cats: ["adults", "training"]
       },
       {
         type: "video",
-        src: "kinza gallary/kinza training video 2.mp4",
-        poster: "assets/gallery/posters/training-2.webp",
-        title: { en: "Girls Self-Defence Pad Training", hi: "लड़कियों का पैड प्रशिक्षण", mr: "मुलींचा पॅड सराव" },
-        cats: ["kids", "training"],
-        hidden: false
+        src: "media/videos/adults-fitness/adult-battle-ropes-power.mp4",
+        poster: "media/videos/posters/adult-battle-ropes-power.webp",
+        title: { en: "Battle Ropes Power Conditioning", hi: "बैटल रोप्स पावर वर्कआउट", mr: "बॅटल रोप्स पॉवर सराव" },
+        cats: ["adults", "training"]
       },
       {
         type: "video",
-        src: "kinza gallary/kinza training video 3.mp4",
-        poster: "assets/gallery/posters/training-3.webp",
-        title: { en: "Little Champ Pad Work", hi: "नन्हे चैंपियन का पैड वर्क", mr: "छोट्या चॅम्पियनचा पॅड सराव" },
-        cats: ["kids", "training"],
-        hidden: false
+        src: "media/videos/adults-fitness/adult-battle-ropes-endurance.mp4",
+        poster: "media/videos/posters/adult-battle-ropes-endurance.webp",
+        title: { en: "Battle Ropes Stamina & Cardio", hi: "बैटल रोप्स स्टैमिना और कार्डियो", mr: "बॅटल रोप्स स्टॅमिना व कार्डिओ" },
+        cats: ["adults", "training"]
       },
       {
         type: "video",
-        src: "kinza gallary/kinza training video 4.mp4",
-        poster: "assets/gallery/posters/training-4.webp",
-        title: { en: "Speed & Reflex Pad Drill", hi: "स्पीड और रिफ्लेक्स अभ्यास", mr: "वेग आणि चपळता सराव" },
-        cats: ["kids", "training"],
-        hidden: false
-      },
-      {
-        type: "video",
-        src: "kinza gallary/kinza kids training.mp4",
-        poster: "assets/gallery/posters/kids-training.webp",
-        title: { en: "Kids Kettlebell & Strength Drill", hi: "बच्चों का स्ट्रेंथ अभ्यास", mr: "मुलांचा ताकद वाढवणारा सराव" },
-        cats: ["kids", "training"],
-        hidden: false
-      },
-      {
-        type: "video",
-        src: "kinza gallary/kinza kids training 2.mp4",
-        poster: "assets/gallery/posters/kids-training-2.webp",
-        title: { en: "Kids Balance & Agility Warm-Up", hi: "बच्चों का बैलेंस और एजिलिटी वार्म-अप", mr: "मुलांचा समतोल आणि चपळता सराव" },
-        cats: ["kids", "training"],
-        hidden: false
-      },
-      {
-        type: "video",
-        src: "kinza gallary/kinza kickup training video.mp4",
-        poster: "assets/gallery/posters/kickup-training.webp",
-        title: { en: "Tire Conditioning & Kickup Drill", hi: "टायर कंडीशनिंग अभ्यास", mr: "टायर कंडिशनिंग सराव" },
-        cats: ["kids", "training"],
-        hidden: false
-      },
-
-      // --- ADULTS & FITNESS VIDEOS ---
-      {
-        type: "video",
-        src: "kinza gallary/kinza adult video.mp4",
-        poster: "assets/gallery/posters/adult-1.webp",
+        src: "media/videos/adults-fitness/adult-shadow-boxing-combos.mp4",
+        poster: "media/videos/posters/adult-shadow-boxing-combos.webp",
         title: { en: "Shadow Boxing & Fast Combinations", hi: "शैडो बॉक्सिंग अभ्यास", mr: "शॅडो बॉक्सिंग सराव" },
-        cats: ["adults", "training"],
-        hidden: false
+        cats: ["adults", "training"]
       },
       {
         type: "video",
-        src: "kinza gallary/kinza training 5.mp4",
-        poster: "assets/gallery/posters/training-5a.webp",
+        src: "media/videos/adults-fitness/adult-mma-guard-sparring.mp4",
+        poster: "media/videos/posters/adult-mma-guard-sparring.webp",
         title: { en: "MMA Guard & Sparring Practice", hi: "MMA गार्ड और स्पारिंग अभ्यास", mr: "MMA गार्ड आणि स्पारिंग सराव" },
-        cats: ["adults", "training"],
-        hidden: false
+        cats: ["adults", "training"]
       },
       {
         type: "video",
-        src: "kinza gallary/kinza training video adult 5.mp4",
-        poster: "assets/gallery/posters/adult-training-5.webp",
+        src: "media/videos/adults-fitness/womens-kickboxing-sparring.mp4",
+        poster: "media/videos/posters/womens-kickboxing-sparring.webp",
         title: { en: "Women's Kickboxing & Pad Sparring", hi: "महिला किकबॉक्सिंग और स्पारिंग", mr: "महिला किकबॉक्सिंग व स्पारिंग" },
-        cats: ["adults", "training"],
-        hidden: false
+        cats: ["adults", "training"]
       },
       {
         type: "video",
-        src: "kinza gallary/kinza training videdo adult 5.mp4",
-        poster: "assets/gallery/posters/adult-training-5b.webp",
+        src: "media/videos/adults-fitness/adult-heavy-bag-boxing.mp4",
+        poster: "media/videos/posters/adult-heavy-bag-boxing.webp",
         title: { en: "Heavy Bag Boxing Workout", hi: "हैवी बैग बॉक्सिंग वर्कआउट", mr: "हेवी बॅग बॉक्सिंग सराव" },
-        cats: ["adults", "training"],
-        hidden: false
+        cats: ["adults", "training"]
       },
       {
         type: "video",
-        src: "kinza gallary/kinza adult training video 8.mp4",
-        poster: "assets/gallery/posters/adult-training-8.webp",
+        src: "media/videos/adults-fitness/adult-self-defence-counters.mp4",
+        poster: "media/videos/posters/adult-self-defence-counters.webp",
         title: { en: "Self-Defence Counter Drill", hi: "आत्मरक्षा काउंटर ड्रिल", mr: "स्वसंरक्षण प्रतिहल्ला सराव" },
-        cats: ["adults", "training"],
-        hidden: false
+        cats: ["adults", "training"]
       },
       {
         type: "video",
-        src: "kinza gallary/kinza adult video 2.mp4",
-        poster: "assets/gallery/posters/adult-2.webp",
+        src: "media/videos/adults-fitness/adult-footwork-stance-drill.mp4",
+        poster: "media/videos/posters/adult-footwork-stance-drill.webp",
         title: { en: "Footwork & Stance Mobility", hi: "फुटवर्क और स्टांस अभ्यास", mr: "फुटवर्क आणि स्टान्स सराव" },
-        cats: ["adults", "training"],
-        hidden: false
+        cats: ["adults", "training"]
       },
       {
         type: "video",
-        src: "kinza gallary/kinza adult video 3.mp4",
-        poster: "assets/gallery/posters/adult-3.webp",
+        src: "media/videos/adults-fitness/adult-core-pushup-conditioning.mp4",
+        poster: "media/videos/posters/adult-core-pushup-conditioning.webp",
         title: { en: "Core & Push-Up Conditioning", hi: "कोर और पुश-अप कंडीशनिंग", mr: "कोअर आणि पुश-अप फिटनेस" },
-        cats: ["adults", "training"],
-        hidden: false
+        cats: ["adults", "training"]
       },
       {
         type: "video",
-        src: "kinza gallary/kinza adult video 4.mp4",
-        poster: "assets/gallery/posters/adult-4.webp",
+        src: "media/videos/adults-fitness/adult-monkey-bar-strength.mp4",
+        poster: "media/videos/posters/adult-monkey-bar-strength.webp",
         title: { en: "Monkey Bar Grip & Upper Body Strength", hi: "मंकी बार ग्रिप और स्ट्रेंथ", mr: "मंकी बार ग्रिप व ताकद सराव" },
-        cats: ["adults", "training"],
-        hidden: false
+        cats: ["adults", "training"]
       },
       {
         type: "video",
-        src: "kinza gallary/kinza exercise .mp4",
-        poster: "assets/gallery/posters/exercise.webp",
+        src: "media/videos/adults-fitness/traditional-mudgar-workout.mp4",
+        poster: "media/videos/posters/traditional-mudgar-workout.webp",
         title: { en: "Traditional Mudgar Strength Training", hi: "पारंपरिक मुदगर स्ट्रेंथ ट्रेनिंग", mr: "पारंपरिक मुदगल ताकद सराव" },
-        cats: ["adults", "training"],
-        hidden: false
+        cats: ["adults", "training"]
       },
 
-      // --- FUN DAYS & DOJO MOMENTS ---
+      // --- KIDS PAD WORK, SPARRING & CONDITIONING ---
       {
         type: "video",
-        src: "kinza gallary/kinza video 3.mp4",
-        poster: "assets/gallery/posters/video-3.webp",
-        title: { en: "Team Tug-of-War Challenge", hi: "टीम रस्साकशी चैलेंज", mr: "रस्सीखेच स्पर्धा" },
-        cats: ["kids", "fun", "dojo"],
-        hidden: false
+        src: "media/videos/kids-training/kids-boxing-sparring-sensei.mp4",
+        poster: "media/videos/posters/kids-boxing-sparring-sensei.webp",
+        title: { en: "Kids Boxing Sparring Under Sensei", hi: "सेंसेई की निगरानी में बच्चों की बॉक्सिंग स्पारिंग", mr: "सेन्सेईंच्या मार्गदर्शनाखाली मुलांचे बॉक्सिंग स्पारिंग" },
+        cats: ["kids", "training"]
       },
       {
         type: "video",
-        src: "kinza gallary/kinza kids fun 3.mp4",
-        poster: "assets/gallery/posters/kids-fun-3.webp",
-        title: { en: "Teamwork & Passing Game", hi: "टीमवर्क और बॉल गेम", mr: "संघभावना आणि खेळ" },
-        cats: ["kids", "fun"],
-        hidden: false
+        src: "media/videos/kids-training/kids-gloves-sparring-drill-01.mp4",
+        poster: "media/videos/posters/kids-gloves-sparring-drill-01.webp",
+        title: { en: "Boxing Gloves Sparring Practice", hi: "बॉक्सिंग ग्लव्स स्पारिंग अभ्यास", mr: "बॉक्सिंग ग्लोव्हज स्पारिंग सराव" },
+        cats: ["kids", "training"]
       },
       {
         type: "video",
-        src: "kinza gallary/kinza kids fun video.mp4",
-        poster: "assets/gallery/posters/kids-fun.webp",
-        title: { en: "Fun Hurdle Relay Activity", hi: "हर्डल रिले फन गेम", mr: "हर्डल रिले मजेदार खेळ" },
-        cats: ["kids", "fun"],
-        hidden: false
+        src: "media/videos/kids-training/kids-gloves-sparring-drill-02.mp4",
+        poster: "media/videos/posters/kids-gloves-sparring-drill-02.webp",
+        title: { en: "Partner Sparring Drill with Sensei", hi: "सेंसेई के साथ पार्टनर स्पारिंग ड्रिल", mr: "सेन्सेईंसोबत पार्टनर स्पारिंग सराव" },
+        cats: ["kids", "training"]
       },
       {
         type: "video",
-        src: "kinza gallary/kinza kid having fun video.mp4",
-        poster: "assets/gallery/posters/kid-fun-1.webp",
-        title: { en: "Stepper Jump & Smiles", hi: "स्टेपर जंप और मस्ती", mr: "स्टेपर जंप आणि आनंद" },
-        cats: ["kids", "fun"],
-        hidden: false
+        src: "media/videos/kids-training/kids-focus-pad-punching.mp4",
+        poster: "media/videos/posters/kids-focus-pad-punching.webp",
+        title: { en: "Focus Pad Punching Drill", hi: "फोकस पैड पंचिंग अभ्यास", mr: "फोकस पॅड पंचिंग सराव" },
+        cats: ["kids", "training"]
       },
       {
         type: "video",
-        src: "kinza gallary/kinza fun video 1.mp4",
-        poster: "assets/gallery/posters/fun-1.webp",
-        title: { en: "Blindfold Obstacle Fun Challenge", hi: "ब्लाइंडफोल्ड फन चैलेंज", mr: "डोळ्यांवर पट्टी बांधून खेळ" },
-        cats: ["kids", "fun", "dojo"],
-        hidden: false
+        src: "media/videos/kids-training/girls-focus-pad-striking.mp4",
+        poster: "media/videos/posters/girls-focus-pad-striking.webp",
+        title: { en: "Girls Self-Defence Pad Training", hi: "लड़कियों का पैड प्रशिक्षण", mr: "मुलींचा पॅड सराव" },
+        cats: ["kids", "training"]
       },
       {
         type: "video",
-        src: "kinza gallary/kinza fun video 2.mp4",
-        poster: "assets/gallery/posters/fun-2.webp",
-        title: { en: "Weekend Fun Activity at Dojo", hi: "वीकेंड फन एक्टिविटी", mr: "शनिवार-रविवार मजेदार उपक्रम" },
-        cats: ["fun", "dojo"],
-        hidden: false
+        src: "media/videos/kids-training/junior-pad-combinations.mp4",
+        poster: "media/videos/posters/junior-pad-combinations.webp",
+        title: { en: "Little Champ Pad Work", hi: "नन्हे चैंपियन का पैड वर्क", mr: "छोट्या चॅम्पियनचा पॅड सराव" },
+        cats: ["kids", "training"]
       },
       {
         type: "video",
-        src: "kinza gallary/kinza taeacher video 1.mp4",
-        poster: "assets/gallery/posters/coach-1.webp",
+        src: "media/videos/kids-training/kids-speed-reflex-pads.mp4",
+        poster: "media/videos/posters/kids-speed-reflex-pads.webp",
+        title: { en: "Speed & Reflex Pad Drill", hi: "स्पीड और रिफ्लेक्स अभ्यास", mr: "वेग आणि चपळता सराव" },
+        cats: ["kids", "training"]
+      },
+      {
+        type: "video",
+        src: "media/videos/kids-training/kids-kettlebell-strength.mp4",
+        poster: "media/videos/posters/kids-kettlebell-strength.webp",
+        title: { en: "Kids Kettlebell & Strength Drill", hi: "बच्चों का स्ट्रेंथ अभ्यास", mr: "मुलांचा ताकद वाढवणारा सराव" },
+        cats: ["kids", "training"]
+      },
+      {
+        type: "video",
+        src: "media/videos/kids-training/kids-balance-warmup-drill.mp4",
+        poster: "media/videos/posters/kids-balance-warmup-drill.webp",
+        title: { en: "Kids Balance & Agility Warm-Up", hi: "बच्चों का बैलेंस और एजिलिटी वार्म-अप", mr: "मुलांचा समतोल आणि चपळता सराव" },
+        cats: ["kids", "training"]
+      },
+      {
+        type: "video",
+        src: "media/videos/kids-training/kids-tire-agility-drill.mp4",
+        poster: "media/videos/posters/kids-tire-agility-drill.webp",
+        title: { en: "Tire Conditioning & Kickup Drill", hi: "टायर कंडीशनिंग अभ्यास", mr: "टायर कंडिशनिंग सराव" },
+        cats: ["kids", "training"]
+      },
+      {
+        type: "video",
+        src: "media/videos/kids-training/sensei-discipline-briefing.mp4",
+        poster: "media/videos/posters/sensei-discipline-briefing.webp",
         title: { en: "Sensei Talking to Young Students", hi: "बच्चों से बात करते सेंसेई", mr: "विद्यार्थ्यांशी संवाद साधताना सेन्सेई" },
-        cats: ["kids", "dojo"],
-        hidden: false
+        cats: ["kids", "dojo"]
+      },
+
+      // --- DOJO & FUN ACTIVITIES ---
+      {
+        type: "image",
+        src: "media/photos/web/dojo-academy-entrance.webp",
+        thumb: "media/photos/web/dojo-academy-entrance-sm.webp",
+        title: { en: "Kinza Martial Arts Academy Entrance", hi: "Kinza Martial Arts अकादमी प्रवेश", mr: "Kinza Martial Arts अ‍ॅकॅडमी प्रवेशद्वार" },
+        cats: ["dojo"]
+      },
+      {
+        type: "image",
+        src: "media/photos/web/dojo-opening-ceremony.webp",
+        thumb: "media/photos/web/dojo-opening-ceremony-sm.webp",
+        title: { en: "Academy Ribbon-Cutting Opening Day", hi: "अकादमी उद्घाटन दिवस", mr: "अ‍ॅकॅडमी उद्घाटन सोहळा" },
+        cats: ["dojo"]
+      },
+      {
+        type: "image",
+        src: "media/photos/web/fun-dojo-balloon-celebration.webp",
+        thumb: "media/photos/web/fun-dojo-balloon-celebration-sm.webp",
+        title: { en: "Celebration Day with Sensei", hi: "सेंसेई के साथ सेलिब्रेशन डे", mr: "सेन्सेईंसोबत आनंदोत्सव दिवस" },
+        cats: ["kids", "fun", "dojo"]
+      },
+      {
+        type: "image",
+        src: "media/photos/web/fun-little-champ-flex.webp",
+        thumb: "media/photos/web/fun-little-champ-flex-sm.webp",
+        title: { en: "Future Champion Smile", hi: "नन्हा चैंपियन", mr: "भविष्यातील चॅम्पियन" },
+        cats: ["kids", "fun"]
+      },
+      {
+        type: "image",
+        src: "media/photos/web/fun-tournament-team-lunch.webp",
+        thumb: "media/photos/web/fun-tournament-team-lunch-sm.webp",
+        title: { en: "Team Lunch Break at Event", hi: "इवेंट के दौरान टीम लंच ब्रेक", mr: "स्पर्धेदरम्यान टीम जेवणाची सुट्टी" },
+        cats: ["kids", "tournament", "fun"]
       },
       {
         type: "video",
-        src: "kinza gallary/kinza teaschers discussion video 2.mp4",
-        poster: "assets/gallery/posters/coaches-talk-2.webp",
+        src: "media/videos/fun-events/kids-partner-pull-challenge.mp4",
+        poster: "media/videos/posters/kids-partner-pull-challenge.webp",
+        title: { en: "Kids Partner Strength & Fun Game", hi: "बच्चों का पार्टनर स्ट्रेंथ फन गेम", mr: "मुलांचा जोडीने ताकदीचा मजेदार खेळ" },
+        cats: ["kids", "fun"]
+      },
+      {
+        type: "video",
+        src: "media/videos/fun-events/dojo-tug-of-war-game.mp4",
+        poster: "media/videos/posters/dojo-tug-of-war-game.webp",
+        title: { en: "Team Tug-of-War Challenge", hi: "टीम रस्साकशी चैलेंज", mr: "रस्सीखेच स्पर्धा" },
+        cats: ["kids", "fun", "dojo"]
+      },
+      {
+        type: "video",
+        src: "media/videos/fun-events/kids-teamwork-passing-game.mp4",
+        poster: "media/videos/posters/kids-teamwork-passing-game.webp",
+        title: { en: "Teamwork & Passing Game", hi: "टीमवर्क और बॉल गेम", mr: "संघभावना आणि खेळ" },
+        cats: ["kids", "fun"]
+      },
+      {
+        type: "video",
+        src: "media/videos/fun-events/kids-hurdle-relay-race.mp4",
+        poster: "media/videos/posters/kids-hurdle-relay-race.webp",
+        title: { en: "Fun Hurdle Relay Activity", hi: "हर्डल रिले फन गेम", mr: "हर्डल रिले मजेदार खेळ" },
+        cats: ["kids", "fun"]
+      },
+      {
+        type: "video",
+        src: "media/videos/fun-events/kids-stepper-jump-fun.mp4",
+        poster: "media/videos/posters/kids-stepper-jump-fun.webp",
+        title: { en: "Stepper Jump & Smiles", hi: "स्टेपर जंप और मस्ती", mr: "स्टेपर जंप आणि आनंद" },
+        cats: ["kids", "fun"]
+      },
+      {
+        type: "video",
+        src: "media/videos/fun-events/dojo-blindfold-obstacle-game.mp4",
+        poster: "media/videos/posters/dojo-blindfold-obstacle-game.webp",
+        title: { en: "Blindfold Obstacle Fun Challenge", hi: "ब्लाइंडफोल्ड फन चैलेंज", mr: "डोळ्यांवर पट्टी बांधून खेळ" },
+        cats: ["kids", "fun", "dojo"]
+      },
+      {
+        type: "video",
+        src: "media/videos/fun-events/weekend-fun-relay-activity.mp4",
+        poster: "media/videos/posters/weekend-fun-relay-activity.webp",
+        title: { en: "Weekend Fun Activity at Dojo", hi: "वीकेंड फन एक्टिविटी", mr: "शनिवार-रविवार मजेदार उपक्रम" },
+        cats: ["fun", "dojo"]
+      },
+      {
+        type: "video",
+        src: "media/videos/fun-events/dojo-community-guest-talk.mp4",
+        poster: "media/videos/posters/dojo-community-guest-talk.webp",
         title: { en: "Dojo Community Talk", hi: "डोजो कम्युनिटी चर्चा", mr: "डोजो संवाद सत्र" },
-        cats: ["dojo", "fun"],
-        hidden: false
+        cats: ["dojo", "fun"]
       }
     ]
   }
